@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS + SCSS: Zero to Hero</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <button id="menu-toggle" class="icon-btn" aria-label="Toggle Menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+    <span class="mobile-title">CSS + SCSS Notes</span>
+    <button id="mobile-theme-toggle" class="icon-btn" aria-label="Toggle Theme">◐</button>
+  </header>
+
+  <!-- Sidebar Overlay for Mobile -->
+  <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+  <div class="app-layout">
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-badge">FE</span>
+          <h1>CSS + SCSS</h1>
+        </div>
+        <button id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="progress-container">
+        <div class="progress-meta">
+          <span>Progress</span>
+          <span id="progress-text">0 / 16</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Search Input -->
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Filter modules..." autocomplete="off" />
+      </div>
+
+      <!-- Module List -->
+      <nav aria-label="Modules">
+        <ul id="module-list" class="module-list"></ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <div class="content-wrapper">
+        <div class="module-meta-bar">
+          <span id="current-module-tag" class="module-tag">Module 01</span>
+          <label class="complete-toggle">
+            <input type="checkbox" id="complete-checkbox" />
+            <span>Mark as completed</span>
+          </label>
+        </div>
+
+        <article id="markdown-body" class="markdown-body">
+          <!-- Rendered Markdown goes here -->
+        </article>
+
+        <!-- Bottom Prev / Next Navigation -->
+        <nav class="doc-pagination">
+          <button id="prev-btn" class="nav-card prev" disabled>
+            <span class="nav-label">← Previous</span>
+            <span id="prev-title" class="nav-title">None</span>
+          </button>
+          <button id="next-btn" class="nav-card next">
+            <span class="nav-label">Next →</span>
+            <span id="next-title" class="nav-title">Selectors, Cascade & Specificity</span>
+          </button>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
